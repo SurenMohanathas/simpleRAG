@@ -99,11 +99,10 @@ async def health():
 
 
 # Import and include routers
-from app.routers import documents
+from app.routers import documents, chat
 app.include_router(documents.router, prefix="/api/documents", tags=["documents"])
-# TODO: Uncomment when chat router is implemented
-# from app.routers import chat
-# app.include_router(chat.router, prefix="/api/chat", tags=["chat"])
+app.include_router(chat.router, prefix="/api/chat", tags=["chat"])
+app.include_router(chat.router, prefix="/api", tags=["query"])
 
 
 if __name__ == "__main__":

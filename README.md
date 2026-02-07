@@ -129,23 +129,23 @@ Once the backend is running, visit:
 
 ### Phase 1: Core Backend ✅
 - [x] Project structure
-- [ ] Document upload & processing
-- [ ] Text extraction (PDF, DOCX, TXT, MD)
-- [ ] Document chunking
-- [ ] Vector database integration
-- [ ] Embedding generation
+- [x] Document upload & processing
+- [x] Text extraction (PDF, DOCX, TXT, MD)
+- [x] Document chunking
+- [x] Vector database integration
+- [x] Embedding generation
 
-### Phase 2: Claude Integration
-- [ ] Claude API integration
-- [ ] RAG prompt engineering
-- [ ] Query endpoint
-- [ ] Source citation
+### Phase 2: Claude Integration ✅
+- [x] Claude API integration
+- [x] RAG prompt engineering
+- [x] Query endpoint
+- [x] Source citation
 
-### Phase 3: Chat Functionality
-- [ ] Session management
-- [ ] Chat history storage
-- [ ] Multi-turn conversations
-- [ ] Context window management
+### Phase 3: Chat Functionality ✅
+- [x] Session management
+- [x] Chat history storage
+- [x] Multi-turn conversations
+- [x] Context window management
 
 ### Phase 4: Frontend
 - [ ] File upload component
