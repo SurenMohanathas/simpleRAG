@@ -147,11 +147,11 @@ Once the backend is running, visit:
 - [x] Multi-turn conversations
 - [x] Context window management
 
-### Phase 4: Frontend
-- [ ] File upload component
-- [ ] Document library view
-- [ ] Chat interface
-- [ ] Response display with citations
+### Phase 4: Frontend ✅
+- [x] File upload component
+- [x] Document library view
+- [x] Chat interface
+- [x] Response display with citations
 
 ### Phase 5: Polish & Deploy
 - [ ] Error handling
